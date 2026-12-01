@@ -3,6 +3,9 @@ from registros_bme680 import consultar_registros_bme680
 
 
 def main():
+    """Gestiona el menú principal del sistema de monitoreo industrial."""
+
+    # Mantiene activo el menú hasta que el usuario decida salir.
     while True:
         print("\n===== SISTEMA DE MONITOREO INDUSTRIAL =====")
         print("1. Control de temperatura del autoclave")
@@ -11,6 +14,7 @@ def main():
 
         opcion = input("Seleccione una opción: ")
 
+        # Ejecuta el módulo correspondiente a la opción seleccionada.
         if opcion == "1":
             control_autoclave()
         elif opcion == "2":
@@ -22,5 +26,6 @@ def main():
             print("Opción inválida. Intente nuevamente.")
 
 
+# Punto de entrada del programa principal.
 if __name__ == "__main__":
     main()
